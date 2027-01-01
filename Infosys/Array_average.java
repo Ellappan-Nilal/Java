@@ -9,6 +9,5 @@ class Array_average {
         avg = sum / arr.length;
     }
     System.out.print(avg);
-    }
-    
+    }    
 }
